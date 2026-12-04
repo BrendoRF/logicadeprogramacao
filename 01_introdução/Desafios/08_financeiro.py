@@ -1,0 +1,5 @@
+print("CONTROLE FINANCEIRO")
+print("Saldo inicial: R$500.00")
+print("Depósito: R$200.00")
+print("Saque: R$150.00")
+print(f"Saldo final: R${500+200-150}")

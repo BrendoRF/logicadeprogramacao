@@ -1,0 +1,5 @@
+print("="*30)
+print("BOLETIM ESCOLAR\n")
+print("Nome: Wesley Kass")
+print("Português: 9,0\nMatemática: 5,5\nInformatica: 6,0")
+print("Status: APROVADO")

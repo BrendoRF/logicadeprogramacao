@@ -1,0 +1,7 @@
+print("PROCESSAMENTO DE PEDIDO")
+print("1. Receber pedido")
+print("2. Conferir pedido")
+print("3. Separar pedido")
+print("4. Embalar pedido")
+print("5. Enviar para entrega")
+print("6. Notificar o cliente")

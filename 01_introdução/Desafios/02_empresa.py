@@ -1,0 +1,5 @@
+print("="*30)
+print("Empresa: Natura")
+print("Empresa da área de cosmesticos")
+print("Cidade: Fortaleza-CE\nTelefone: (85)9 8765-4321")
+print("="*30)

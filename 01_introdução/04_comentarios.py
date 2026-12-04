@@ -1,2 +1,2 @@
-# Exibe uma mensagem de boas-vindas
-print("Bem-vindo ao sistema!")
+#exibe uma mensagem de boa vindas
+print("Bom dia!")
