@@ -1,0 +1,5 @@
+nome = input("Digite seu nome: \n")
+cidade = input ("Digite sua cidade: ")
+print(f"Nome: {nome}")
+print(f"Cidade: {cidade}")
+print("Dados recebidos")
