@@ -1,0 +1,6 @@
+print("olá mundo!")
+print("terceira aula de logica")
+print("www.professoreugenio.com")
+print("="*40)
+print("SENAC/IJCPM")
+print("="*40)

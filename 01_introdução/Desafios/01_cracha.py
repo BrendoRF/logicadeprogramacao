@@ -1,0 +1,7 @@
+print("CRACHÁ DO ESTUDANTE")
+print("="*35)
+print("Nome: Wesley Kass")
+print("Curso: Logíca de programação")
+print("Turma: 2026.02")
+print("Turno: 08h - 12h")
+print("="*35)
