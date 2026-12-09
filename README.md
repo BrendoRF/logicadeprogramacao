@@ -30,4 +30,15 @@ o main e a branch principal do repertório
 ## USO DE BRANCH
 
 git branch
-<!-->
+<!-- listar as branchs (ramos da arvore principal) -->
+git switch -c nomenovabranch
+<!-- criar nova branch -->
+
+git switch nomedabranch
+<!-- para mudar de branch -->
+
+git push -u origin nomedabranch
+<!-- sempre na primeira vez, depois só use git push -->
+
+## ENDEREÇO DO USUÁRIO
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
