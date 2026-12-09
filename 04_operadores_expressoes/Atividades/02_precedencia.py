@@ -1,0 +1,5 @@
+a = float(input("Primeiro número: "))
+b = float(input("Segundo número: "))
+c = float(input("Terceiro número: "))
+print("sem parênteses:", a + b * c)
+print("com parênteses:", (a + b) * c)
