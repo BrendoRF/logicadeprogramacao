@@ -1,0 +1,16 @@
+nome = input("Digite seu nome: ")
+n1 = int(input("Digite a primeira nota: "))
+n2 = int(input("Digite a segunda nota: "))
+n3 = int(input("Digite a terceira nota: "))
+media = (n1+n2+n3)/3
+
+print("="*30)
+print("CONTROLE DE NOTAS")
+print("="*30)
+print(f"Nome do aluno: {nome}")
+print(f"Primera nota: {n1:.2f}")
+print(f"Segunda nota: {n2:.2f}")
+print(f"terceira nota: {n3:.2f}")
+print("-"*30)
+print(f"Média final: {media:.2f}")
+print("="*30)
