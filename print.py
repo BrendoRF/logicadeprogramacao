@@ -1,0 +1,12 @@
+nome = input("Digite seu nome: ")
+sobrenome = input("Digite seu sobrenome: ")
+
+print(f"="*30)
+print(f"Bom dia, hoje é sexta feira!")
+print(f"Curso de Lógica de Programação")
+print(f"Operadores lógicos")
+print(f"Manipulação de textos")
+print(f"Variáveis, string, int, float")
+print(f"="*30)
+print(f"Nome: {nome} {sobrenome}")
+print(f"="*30)
